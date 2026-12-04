@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data
+*.csv
+*.xlsx
+!data/exemple*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
